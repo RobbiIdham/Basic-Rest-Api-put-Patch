@@ -1,0 +1,26 @@
+{
+  "name": "basic-rest-api-put-patch",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RobbiIdham/Basic-Rest-Api-put-Patch.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/RobbiIdham/Basic-Rest-Api-put-Patch/issues"
+  },
+  "homepage": "https://github.com/RobbiIdham/Basic-Rest-Api-put-Patch#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.11"
+  }
+}
